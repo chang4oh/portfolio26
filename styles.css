@@ -38,7 +38,7 @@ main {
   font-weight: 700;
 }
 .server-icon { position: absolute; z-index: 2; top: 40px; left: 28px; width: 108px; height: 108px; border: 7px solid var(--panel); border-radius: 50%; object-fit: cover; }
-.online-dot { position: absolute; z-index: 3; top: 118px; left: 112px; width: 30px; height: 30px; border: 5px solid var(--panel); border-radius: 50%; background: #23a559; }
+.online-dot { position: absolute; z-index: 3; top: 116px; left: 106px; width: 30px; height: 30px; border: 5px solid var(--panel); border-radius: 50%; background: #23a559; }
 .intro { padding: 70px 38px 36px; background: var(--deep); }
 .profile-row { display: flex; align-items: center; gap: 16px; }
 .avatar { width: 58px; height: 58px; border-radius: 50%; font-size: 1.5rem; box-shadow: 0 0 0 4px var(--deep); object-fit: cover; }
