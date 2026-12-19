@@ -73,9 +73,9 @@ h1 span { color: var(--accent); }
     background: radial-gradient(ellipse at 50% 40%, #1d3b32 0, #172520 38%, #101618 74%);
     border: 1px solid #2a3838;
 }
-.glyph-grid { width: min(100%, 260px); display: flex; flex-direction: column; gap: 10px; }
-.glyph-row { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 10px; }
-.glyph-row span { display: block; aspect-ratio: 1; max-width: 15px; width: 100%; border-radius: 50%; background: #293733; border: 1px solid #3a4844; justify-self: center; }
+.glyph-grid { width: min(100%, 160px); display: flex; flex-direction: column; gap: 24px; }
+.glyph-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.glyph-row span { display: block; aspect-ratio: 1; max-width: 22px; width: 100%; border-radius: 50%; background: #293733; border: 1px solid #3a4844; justify-self: center; }
 .glyph-row span.lit { background: #cafee3; border-color: #e0ffec; box-shadow: 0 0 5px #a8e6ca, 0 0 15px #60ebad6b; }
 figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-top: 14px; font-size: .74rem; color: var(--muted); }
 .figure-key { display: inline-flex; align-items: center; gap: 8px; }

@@ -29,7 +29,7 @@ Open [http://localhost:8000](http://localhost:8000).
 
 The page preserves the Vercel Analytics and Speed Insights scripts from the original portfolio. These endpoints are provided by Vercel rather than the local development server.
 
-The drone-font illustration is based on the seven-row glyph patterns in [rlsms](https://github.com/chang4oh/rlsms), not a photograph of a physical flight.
+The drone-font illustration is based on the three-row aerial font in [drone-show-crazyswarm2](https://github.com/chang4oh/drone-show-crazyswarm2), not a photograph of a physical flight. [rlsms](https://github.com/chang4oh/rlsms) is a separate C++ ticker simulator.
 
 ## Author
 

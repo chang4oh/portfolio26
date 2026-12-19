@@ -50,20 +50,16 @@
         </div>
 
         <figure class="glyph-figure">
-            <div class="figure-heading"><span>Drone font preview</span><span class="mono">HI</span></div>
-            <div class="glyph-display" role="img" aria-label="The letters H and I formed by 27 illuminated cells in a seven-row grid.">
+            <div class="figure-heading"><span>Drone font preview</span><span class="mono">H</span></div>
+            <div class="glyph-display" role="img" aria-label="The letter H displayed using seven illuminated drones in a three-by-three formation.">
                 <div class="glyph-grid">
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span><span class="lit"></span><span class="lit"></span><span class="lit"></span></div>
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span></div>
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span></div>
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span class="lit"></span><span class="lit"></span><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span></div>
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span></div>
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span></div>
-                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span></span><span class="lit"></span><span></span><span class="lit"></span><span class="lit"></span><span class="lit"></span></div>
+                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span class="lit"></span></div>
+                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span class="lit"></span><span class="lit"></span></div>
+                    <div class="glyph-row" aria-hidden="true"><span class="lit"></span><span></span><span class="lit"></span></div>
                 </div>
             </div>
-            <figcaption><span class="figure-key"><i aria-hidden="true"></i> Active glyph cell</span><span class="mono">7 rows · 27 lit cells</span></figcaption>
-            <p class="figure-note">Illustration using the seven-row glyph pattern from my simulator’s drone font.</p>
+            <figcaption><span class="figure-key"><i aria-hidden="true"></i> Illuminated drone</span><span class="mono">3 × 3 · 7 of 9 lit</span></figcaption>
+            <p class="figure-note">Illustration of a character from my three-row aerial font. The drones display one character at a time.</p>
         </figure>
     </section>
 
@@ -77,27 +73,27 @@
             <div class="research-content">
                 <p class="category">Primary research project</p>
                 <h3>Interactive Drone Light Show</h3>
-                <p class="research-lead">How can a limited fleet of drones continuously display audience-generated text in the air?</p>
-                <p>My research investigates message-driven character formations, reusable drone queues, and smooth right-to-left scrolling. The aim is to make aerial messaging responsive, readable, and efficient while evaluating movement and proximity constraints in simulation.</p>
+                <p class="research-lead">How can a small drone fleet broadcast live audience messages as readable aerial characters?</p>
+                <p>My research explores audience-driven messaging using a nine-drone, three-by-three tilted formation. A custom aerial font maps text to light patterns, while the controller handles staggered takeoff, formation rotation, message playback, and landing. I use simulation to evaluate readability, timing, and proximity constraints.</p>
                 <div class="tags" aria-label="Research technologies">
-                    <span>C++23</span><span>raylib</span><span>ROS 2</span><span>Swarm algorithms</span>
+                    <span>Python</span><span>ROS 2 Jazzy</span><span>Crazyswarm2</span><span>Gazebo</span><span>RViz</span>
                 </div>
                 <div class="project-links">
-                    <a href="https://github.com/chang4oh/rlsms" target="_blank" rel="noopener noreferrer">Simulator source <span aria-hidden="true">↗</span></a>
+                    <a href="https://github.com/chang4oh/drone-show-crazyswarm2" target="_blank" rel="noopener noreferrer">Research source <span aria-hidden="true">↗</span></a>
                     <a href="https://docs.google.com/presentation/d/1DoMu2an0HfbPvSODpVnOyf8LfWGqQTRzk_WrUQsAx1g/edit?usp=sharing" target="_blank" rel="noopener noreferrer">Research presentation <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
             <div class="research-details">
                 <h4>Implemented in the simulator</h4>
                 <ul class="check-list">
-                    <li>Text-to-glyph mapping and dynamic fleet allocation</li>
-                    <li>Row-based drone queues and continuous formation transitions</li>
-                    <li>Multi-user messaging and live typing previews</li>
-                    <li>Proximity diagnostics and automated tests</li>
+                    <li>Custom aerial font and real-time character playback</li>
+                    <li>Simulated nine-drone choreography and rotation</li>
+                    <li>Shared online chat and durable message history</li>
+                    <li>Tracking, proximity, and landing logic with offline regression tests</li>
                 </ul>
                 <div class="research-next">
                     <h4>Research direction</h4>
-                    <p>Evaluate display legibility, transition latency, collision constraints, and physical drone integration.</p>
+                    <p>Evaluate display legibility and timing, validate powered Gazebo behavior, and investigate physical Crazyflie integration. The current project is simulation-only.</p>
                 </div>
             </div>
         </article>
@@ -110,6 +106,16 @@
         </div>
 
         <div class="project-grid">
+            <article class="project-card">
+                <p class="category">Robotics · Graphics simulation</p>
+                <h3>Drone Swarm Ticker Simulator (rlsms)</h3>
+                <p>A separate C++ simulation prototype exploring reusable drone queues, variable-width glyphs, multi-user messaging, and continuous right-to-left aerial text scrolling.</p>
+                <div class="tags"><span>C++23</span><span>raylib</span><span>Swarm algorithms</span></div>
+                <div class="project-links">
+                    <a href="https://github.com/chang4oh/rlsms" target="_blank" rel="noopener noreferrer" aria-label="Drone swarm ticker simulator source code">Source code <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+
             <article class="project-card">
                 <p class="category">Computer vision · Research tool</p>
                 <h3>Coordinate Labeler</h3>
